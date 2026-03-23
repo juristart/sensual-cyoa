@@ -1,0 +1,148 @@
+{
+  "intro": {
+    "gm": {
+        "text": "Tu viens de lui envoyer l'invitation mystère à sa porte. C'est le début de l'aventure.\n\nDescription envoyée :\nL'invitation contient une clé dorée pour la suite 509 et un mot : 'Rejoins-moi si tu l'oses...'",
+        "choices": [
+            {"id": "c1", "text": "Attendre de voir sa réaction et son choix."}
+        ],
+        "nextChapters": [
+            {"id": "preparation", "label": "Lancer le Chapitre : La Préparation"}
+        ]
+    },
+    "player": {
+        "title": "A Mysterious Delivery...",
+        "text": "It is 8:00 PM. A very special delivery has just been dropped at your door. Inside an elegant box, you find a heavy golden hotel key and a black envelope. Inside is a chic little card with a handwritten message:\n\n'I booked suite 509 for us tonight. I want you very much. Join me if you dare...'\n\nYour heart races. You recognize his handwriting. What do you do?",
+        "image": "assets/mysterious_invitation.png",
+        "choices": [
+            {"id": "c1", "text": "A. Smile. Immediately find the perfect, extremely special lingerie and get ready for him."},
+            {"id": "c2", "text": "B. You feel playful. Send a very suggestive photo to this 'stranger' to build the tension before leaving."},
+            {"id": "c3", "text": "C. Don't waste a second. Put on a large trench coat over your bare skin, nothing underneath, and head to the hotel."}
+        ],
+        "nextChapters": {
+            "c1": "lingerie_selection",
+            "c2": "photo_tease",
+            "c3": "elevator_tension"
+        }
+    }
+  },
+  "lingerie_selection": {
+    "gm": {
+        "text": "Elle a choisi de se préparer avec soin. Elle cherche la tenue parfaite.\n\nAction : Suggère-lui quelque chose de spécifique pour la faire monter en température.",
+        "choices": [],
+        "nextChapters": [{"id": "hallway_walk", "label": "Vers l'hôtel"}]
+    },
+    "player": {
+        "title": "The Perfect Choice",
+        "text": "You stand before your mirror, the golden key resting on the vanity. You sift through your most delicate lace, finally settling on a deep crimson set that contrasts beautifully with your skin. As you fasten the clasps, you can almost feel his hands on you already.\n\nYou apply a touch of your signature perfume—the one he loves—and slip into a sleek silk dress.",
+        "image": "assets/lingerie_selection.png",
+        "choices": [
+            {"id": "c1", "text": "Next: Leave for the hotel."}
+        ],
+        "nextChapters": {"c1": "hallway_walk"}
+    }
+  },
+  "photo_tease": {
+      "gm": {
+          "text": "Elle t'envoie une photo suggestive avant de partir. Comment réagis-tu ?\n\nAction : Envoie-lui un message court et intense via le chat socket.",
+          "choices": [],
+          "nextChapters": [{"id": "hallway_walk", "label": "Vers l'hôtel"}]
+      },
+      "player": {
+          "title": "Digital Desire",
+          "text": "You take a quick, breathless photo—just enough to show the curve of your hip and the lace of your bra—and hit send. The message 'Delivered' appears, and your pulse quickens. \n\nYou don't wait for a reply. You grab your purse and the key, heading out into the night air.",
+          "image": "assets/photo_tease.png",
+          "choices": [
+              {"id": "c1", "text": "Next: Leave for the hotel."}
+          ],
+          "nextChapters": {"c1": "hallway_walk"}
+      }
+  },
+  "elevator_tension": {
+      "gm": {
+          "text": "Elle est dans l'ascenseur, ne portant qu'un trench. Quelqu'un d'autre monte.\n\nAction : Décris le frisson de l'interdit.",
+          "choices": [],
+          "nextChapters": [{"id": "hallway_walk", "label": "L'arrivée au 5ème"}]
+      },
+      "player": {
+          "title": "Beneath the Silk",
+          "text": "The silk of your trench coat feels electric against your bare skin. In the elevator, a businessman enters. He doesn't know. He sees a chic woman in a coat; he doesn't know that underneath, you are completely vulnerable and ready for the man waiting in 509. \n\nThe '5' button glows. The doors slide open.",
+          "image": "assets/elevator_tension.png",
+          "choices": [
+              {"id": "c1", "text": "Next: Walk to the suite."}
+          ],
+          "nextChapters": {"c1": "hallway_walk"}
+      }
+  },
+  "hallway_walk": {
+    "gm": {
+        "text": "Elle marche dans le couloir. Elle approche de la porte 509.\n\nAction : Prépare-toi à l'accueillir.",
+        "choices": [],
+        "nextChapters": [{"id": "door_moment", "label": "Devant la porte"}]
+    },
+    "player": {
+        "title": "The Golden Path",
+        "text": "The hallway is silent, carpeted in deep navy that muffles your footsteps. 501... 503... 505... Your hand grips the golden key tightly. Each door you pass brings you closer to the inevitable.",
+        "image": "assets/hotel_hallway.png",
+        "choices": [
+            {"id": "c1", "text": "Stop at door 509."}
+        ],
+        "nextChapters": {"c1": "door_moment"}
+    }
+  },
+  "door_moment": {
+      "gm": {
+          "text": "Elle est devant la porte. Elle hésite ou fonce.\n\nAction : Observe-la (si caméra activée).",
+          "choices": [],
+          "nextChapters": [{"id": "room_arrival", "label": "Entrée"}]
+      },
+      "player": {
+          "title": "The Threshold",
+          "text": "Door 509. You stand before it, your breath hitching. This is the moment of no return. You can hear the faint sound of jazz music playing from inside.",
+          "image": "assets/door_509.png",
+          "choices": [
+              {"id": "c1", "text": "A. Take a deep breath and quickly slide the key."},
+              {"id": "c2", "text": "B. Knock softly first, wanting him to know you've arrived."}
+          ],
+          "nextChapters": {"c1": "room_arrival", "c2": "room_arrival"}
+      }
+  },
+  "room_arrival": {
+    "gm": {
+        "text": "Elle est arrivée dans la chambre, elle vient d'entrer.\n\nDescription envoyée :\nLa pièce est dans la pénombre, il y a du champagne et un bandeau noir. Elle est seule. Ton message arrive : 'Je te regarde depuis l'ombre. Ne bouge pas.'",
+        "choices": [
+            {"id": "c1", "text": "Regarde-la à l'écran, observe la réaction à son choix."}
+        ],
+        "nextChapters": [
+            {"id": "the_encounter", "label": "Lancer le Chapitre : La Rencontre"}
+        ]
+    },
+    "player": {
+        "title": "Room 509",
+        "text": "The heavy oak door opens to a dimly lit room. No one is there, but the air is heavy with his presence. On the massive bed, silk sheets covered with rose petals. On the nightstand, two glasses of champagne next to an elegant black satin blindfold.\n\nYou are alone... Suddenly, your phone vibrates. It's a message from him:\n\n'I am watching you from the shadows. Don't move.'",
+        "image": "assets/romantic_hotel_suite.png",
+        "choices": [
+            {"id": "c1", "text": "A. Slowly take a sip of champagne, look provocatively into the shadows, and let your outfit slide down your shoulders."},
+            {"id": "c2", "text": "B. Be completely obedient. Immediately take the black blindfold and cover your eyes, offering yourself in total darkness."},
+            {"id": "c3", "text": "C. Reply 'Come and get me...', then lie back perfectly on the bed waiting for him, ready for anything."}
+        ],
+        "nextChapters": {
+            "c1": "the_encounter",
+            "c2": "the_encounter",
+            "c3": "the_encounter"
+        }
+    }
+  },
+  "the_encounter": {
+    "gm": {
+        "text": "Le moment est venu. Vous vous retrouvez physiquement dans le jeu (et à l'écran). L'histoire textuelle se termine ici, à vous de continuer en vocal et vidéo !",
+        "choices": [],
+        "nextChapters": []
+    },
+    "player": {
+        "title": "The Shadows Unveil",
+        "text": "From the darkest corner of the suite, you hear a slow, deliberate footstep. The tension is unbearable. He steps into the dim light. His eyes are locked onto yours, blazing with desire. He gently takes the phone from your hand, tossing it onto the soft bed.\n\n'Good girl,' he whispers, his lips barely brushing against yours.\n\nThe game is no longer a game.",
+        "image": "assets/encounter_shadows.png",
+        "choices": []
+    }
+  }
+}

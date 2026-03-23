@@ -1,26 +1,22 @@
-# Guide d'Hébergement - Sensual CYOA
+# Guide de Déploiement - Sensual CYOA
 
-Pour rendre votre jeu accessible sur Internet via un lien, voici les meilleures options :
+Ce projet est une application Web interactive avec chat et vidéo (Jitsi) intégrés. Voici comment le mettre en ligne.
 
-## 1. Solution Immédiate : Le "Tunnel" (Gratuit)
-Si vous voulez jouer **tout de suite** sans configurer de serveur distant, utilisez un outil de tunnel.
-1. Lancez votre serveur local : `node server.js`
-2. Dans un autre terminal, installez et lancez `localtunnel` :
-   ```bash
-   npx localtunnel --port 3000
-   ```
-3. Cela vous donnera un lien type `https://xxxx.loca.lt` que vous pouvez envoyer aux joueurs.
+## 1. Solution Rapide : Render (Gratuit & Recommandé)
+Render est la solution la plus simple pour héberger l'application de façon permanente.
 
-## 2. Hébergement Permanent : Render (Recommandé)
-Render est gratuit pour les petites applications Node.js et très simple à utiliser.
-1. Créez un compte sur [render.com](https://render.com).
-2. Créez un "Web Service".
-3. Liez votre dépôt GitHub (ou uploadez les fichiers).
-4. Commande de démarrage : `node server.js`
-5. Render vous fournira une URL permanente : `https://votre-jeu.onrender.com`.
+1. **GitHub** : Créez un dépôt et poussez-y les fichiers (`server.js`, `package.json`, `public/`).
+2. **Render** : Créez un "Web Service", liez votre compte GitHub et sélectionnez le dépôt.
+3. **Configuration** :
+   - Build Command : `npm install`
+   - Start Command : `npm start`
+4. **URL** : Render vous donnera un lien type `https://sensual-cyoa.onrender.com`.
 
-## 3. Stockage des Fichiers
-Tous les fichiers (images, scripts, story) sont déjà organisés dans le dossier `public/`. Il vous suffit d'envoyer tout le dossier `sensual-cyoa` sur votre plateforme de stockage ou de versioning (comme GitHub).
+## 2. Solution Locale (Test) : Tunnel Localtunnel
+Si vous voulez tester rapidement sans déploiement :
+1. Lancez le serveur : `node server.js`
+2. Ouvrez un tunnel : `npx localtunnel --port 3000`
+3. Utilisez le lien généré pour partager l'accès.
 
 ---
-**Note sur la Caméra :** L'intégration utilise Jitsi Meet. Aucun stockage de vidéo n'est effectué sur votre serveur, tout passe par les serveurs sécurisés de Jitsi de manière éphémère.
+**Note :** L'intégration vidéo utilise Jitsi Meet. Tout le flux passe par leurs serveurs sécurisés, garantissant une fluidité optimale sans charge supplémentaire pour votre serveur Render.
